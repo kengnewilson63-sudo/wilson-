@@ -1,0 +1,148 @@
+/* * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+align-items: center;
+justify-content: center;
+display: flex;
+border: 2px solid red;
+height: 100vh;
+  
+}
+.container {
+ 
+    margin: 0 auto;
+    padding: 50px;
+    display: flex;
+    text-align: center;
+    border: 2px solid blue;
+    border-radius: 10PX;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.container-1 {
+border: 2px ;
+}
+.container-2 {
+border: 2px ;
+width:300PX;
+background:rgb(238, 65, 123);
+}
+.container-2 p {
+width: 75%;
+}
+.container-1 input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    background-color: rgb(247, 243, 243)
+    ;
+    border: none;
+} 
+.container-1 button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    background-color: orangered;
+    border: none;
+    cursor: pointer;
+    border-radius: 20PX;
+}         
+.container-2 button {
+    width: 60%;
+    padding: 10px;
+    margin-top: 10px;
+
+    border: none;
+    cursor: pointer;
+    border-radius: 20PX;
+} */
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:#f2f2f2;
+}
+
+/* container */
+
+.container{
+width:800px;
+height:400px;
+display:flex;
+background:white;
+border-radius:10px;
+overflow:hidden;
+box-shadow:0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* LEFT */
+
+.left{
+width:50%;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+padding:40px;
+}
+
+.left h1{
+margin-bottom:20px;
+}
+
+.left input{
+width:80%;
+padding:12px;
+margin:10px 0;
+border:none;
+background:#eee;
+}
+
+.forgot{
+margin:10px 0;
+text-align:center;
+}
+
+.left button{
+margin-top:10px;
+padding:12px 25px;
+border:none;
+border-radius:25px;
+background:#ff4b2b;
+color:white;
+cursor:pointer;
+}
+
+/* RIGHT */
+
+.right{
+width:50%;
+ background:linear-gradient(to right,#ff416c,#ff4b2b); 
+color:white;
+display:flex;
+flex-direction:column; 
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:40px;
+}
+
+.btn-white{
+margin-top:20px;
+padding:12px 25px;
+border-radius:25px;
+border:1px solid white;
+background:transparent;
+color:white;
+cursor:pointer;
+}
